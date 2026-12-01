@@ -8,7 +8,7 @@
 
 **Secure systems, engineered and stress-tested.**
 
-🇵🇦 Panama · **DDL Security** · [czign.com](https://czign.com)
+🇵🇦 Panama · **DDL Security**
 
 </div>
 
@@ -78,19 +78,27 @@ Authorized testing only · Evidence over assumptions · Secure by design
 
 ---
 
-## 🎯 Roadmap
+## 🎯 Certifications & Learning Path
 
-![CEH](https://img.shields.io/badge/CEH-Planned-4A4A4A?style=flat-square)
-![OSCP+](https://img.shields.io/badge/OSCP%2B-Planned-4A4A4A?style=flat-square)
-![OSDA](https://img.shields.io/badge/OSDA-Planned-4A4A4A?style=flat-square)
-![OSEP](https://img.shields.io/badge/OSEP-Future_Goal-2F2F2F?style=flat-square)
+| Certification | Focus | Status |
+|---|---|---|
+| CEH | Certified Ethical Hacker | Planned |
+| OSCP / OSCP+ | Offensive Security | Planned |
+| OSDA | Security Operations | Planned |
+| OSEP | Advanced Penetration Testing | Future Goal |
+
+*Statuses updated as credentials are earned.*
 
 ---
 
-<div align="center">
+<p align="center"><i>Think like an engineer. Analyze like an attacker. Defend like an architect.</i></p>
 
-*Think like an engineer. Analyze like an attacker. Defend like an architect.*
+<p align="center">
+  <b>CARLOS ZACHRISSON × ZACHRISSONDEVS</b>
+  <br>
+  <sub>SECURITY · ENGINEERING · ARCHITECTURE</sub>
+</p>
 
-[czign.com](https://czign.com) · [github.com/czachrisson](https://github.com/czachrisson)
-
-</div>
+<p align="center">
+  <i>Build securely. Think critically. Stay curious.</i>
+</p>
