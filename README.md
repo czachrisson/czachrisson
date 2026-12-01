@@ -74,7 +74,25 @@ Authorized testing only · Evidence over assumptions · Secure by design
 | | |
 |:--|:--|
 | 🛡️ **SOC Lab**<br/>Wazuh SIEM/XDR · detection engineering · log correlation | ⚔️ **Pentest Lab**<br/>Active Directory · web app testing · methodology notes |
-| 🏗️ **Homelab**<br/>Proxmox · network segmentation · WireGuard · reverse proxy | 🤖 **AI Security**<br/>Local LLMs · RAG pipelines · agentic automation |
+| 🏗️ **Homelab**<br/>Proxmox · network segmentation · WireGuard · reverse proxy | 🧩 **Enterprise Systems**<br/>PHP · Node.js · REST APIs · integrations |
+
+---
+
+## 🤖 AI & Security Engineering
+
+Systems that **run locally, integrate into real infrastructure, and assist security work.**
+
+| | |
+|:--|:--|
+| 🧠 **Local AI**<br/>Ollama · Llama · Mistral · GPU inference | 🔎 **RAG & Knowledge**<br/>Embeddings · vector databases · semantic search |
+| ⚙️ **Agents & Automation**<br/>Tool-using agents · orchestration · API integrations | 🛡️ **AI × Security**<br/>LLM-assisted analysis · autonomous security agents |
+
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+
+> *Build intelligent systems that run, integrate, reason, and solve real problems.*
 
 ---
 
